@@ -7,6 +7,12 @@
       "description": "Join our Boxing Day celebrations fun and laughter all the way !\nFull kitchen service until 8pm. ",
       "day": "26th December 2026",
       "image": "/images/img_8110.jpeg"
+    },
+    {
+      "imageStyle": "poster",
+      "name": "New Year with the Waterloo !",
+      "description": "Disco, laughs, Karaoke and Curry ! A fun packed non sensible evening to welcome in 2027.  Laughs, silliness and a good giggle: bowl of curry included to warm up the night !",
+      "day": "December 31st 2026 pm."
     }
   ]
 }
